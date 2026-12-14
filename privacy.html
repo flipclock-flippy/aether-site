@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>개인정보처리방침 — Aether</title><link rel="icon" href="icon.png"><style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--sub:#5c5c63;--line:#dcdce0;--link:#0a63c9}
+@media(prefers-color-scheme:dark){:root{--bg:#18181a;--fg:#f2f2f4;--sub:#a8a8b0;--line:#38383d;--link:#6db3ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,header,footer{max-width:680px;margin:0 auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;padding-top:24px;padding-bottom:24px}
+header a.home{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--fg);margin-right:auto}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:32px;line-height:1.3;margin:32px 0 12px}h2{font-size:21px;margin:40px 0 8px}
+.sub{color:var(--sub)}section[lang=en]{border-top:1px solid var(--line);margin-top:64px}
+li{margin:6px 0}footer{border-top:1px solid var(--line);margin-top:64px;padding-top:20px;padding-bottom:40px;color:var(--sub);font-size:14px}
+</style></head><body>
+<header><a class="home" href="./"><img src="icon.png" width="32" height="32" alt="">Aether</a>
+<a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="#en">English</a></header>
+<main><section lang="ko">
+<h1>개인정보처리방침</h1><p class="sub">시행일: 2026년 12월 14일</p>
+<p>Aether 개발자는 사용자의 파일, Google 계정 정보, 사용 기록을 수집하지 않습니다. Aether는 개발자가 운영하는 서버가 없으며, 앱에 분석·광고·추적 도구가 들어 있지 않습니다.</p>
+<h2>Google 사용자 데이터</h2>
+<ul><li><b>접근하는 데이터:</b> Google Drive의 파일과 폴더, 이름·크기·수정일·공유 상태 같은 파일 정보, 계정 표시와 저장 용량 정보.</li>
+<li><b>사용 목적:</b> 사용자가 앱에서 요청한 탐색, 검색, 미리보기, 열기, 올리기, 내려받기, 이름 변경, 이동, 삭제를 수행합니다.</li>
+<li><b>저장:</b> 로그인 토큰은 이 Mac의 키체인에만 저장합니다. 미리보기나 열기를 위해 받은 파일은 이 Mac의 임시 폴더에 저장될 수 있습니다. 사용자가 내려받은 파일은 사용자가 정한 폴더에 남습니다.</li>
+<li><b>공유:</b> 아래의 AI 기능을 사용자가 직접 실행한 경우를 빼고는 Google 사용자 데이터를 누구에게도 전송하지 않습니다. 판매하거나 광고에 쓰지 않습니다.</li></ul>
+<h2>AI 기능을 사용할 때</h2>
+<p>AI 기능은 선택 사항입니다. 사용자가 AI 엔진을 고르고 기능을 실행하면, 그 기능에 필요한 데이터가 이 Mac에서 선택한 AI 제공자로 직접 전송됩니다. Google Drive 파일도 포함될 수 있습니다.</p>
+<ul><li><b>문서 요약·질문:</b> 파일 이름과 종류, 문서에서 추출한 본문 일부, 사용자의 질문.</li>
+<li><b>폴더 정리·AI 검색:</b> 파일과 폴더의 이름, 종류, 위치, 수정일, 사용자의 검색어.</li>
+<li><b>받는 곳:</b> 사용자가 고른 Google(Gemini), Anthropic(Claude), OpenAI, 사용자가 주소를 입력한 호환 서비스, 또는 사용자가 설치한 AI 명령줄 도구의 제공자. 로컬 LLM을 이 Mac에서 실행하면 데이터가 외부로 나가지 않습니다.</li></ul>
+<p>전송된 데이터의 보관과 이용에는 해당 제공자의 약관과 개인정보처리방침이 적용됩니다. API 키는 이 Mac의 키체인에 저장합니다. 개발자는 Google 사용자 데이터를 AI 모델을 학습시키는 데 쓰지 않습니다.</p>
+<h2>Google 정책 준수</h2>
+<p>Aether가 Google API에서 받은 정보를 사용하고 다른 앱으로 전송하는 것은 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>과 그 안의 제한적 사용(Limited Use) 요건을 따릅니다.</p>
+<h2>데이터 삭제와 권한 해제</h2>
+<ul><li>앱에서 로그아웃하면 저장된 로그인 토큰을 지우고 Google에 권한 해제를 요청합니다.</li>
+<li><a href="https://myaccount.google.com/permissions">Google 계정 권한 페이지</a>에서 언제든지 접근을 끊을 수 있습니다.</li>
+<li>임시 파일은 앱의 설정 › 고급·캐시에서 지울 수 있습니다.</li>
+<li>AI API 키는 설정 › AI 엔진에서 입력란을 비우고 저장하면 지워집니다.</li></ul>
+<h2>변경과 문의</h2>
+<p>내용이 바뀌면 이 페이지와 시행일을 고칩니다. 문의는 <a href="https://github.com/flipclock-flippy/aether-site/issues">문의 게시판</a>에 남겨 주세요. 누구나 볼 수 있는 곳이니 개인정보나 API 키는 적지 마세요.</p>
+</section><section lang="en" id="en">
+<h1>Privacy Policy</h1><p class="sub">Effective December 14, 2026</p>
+<p>The Aether developer does not collect your files, Google account information or usage history. There is no server run by the developer, and the app contains no analytics, advertising or tracking tools.</p>
+<h2>Google user data</h2>
+<ul><li><b>Data accessed:</b> Google Drive files and folders; file details such as name, size, modified date and sharing status; account display and storage quota information.</li>
+<li><b>Use:</b> To carry out the browsing, searching, previewing, opening, uploading, downloading, renaming, moving and deleting that you request in the app.</li>
+<li><b>Storage:</b> Sign-in tokens are stored only in this Mac's Keychain. Files fetched for preview or opening may be kept in a temporary folder on this Mac. Files you download stay in the folder you choose.</li>
+<li><b>Sharing:</b> Google user data is not transferred to anyone, except when you run an AI feature as described below. It is never sold or used for advertising.</li></ul>
+<h2>When you use AI features</h2>
+<p>AI features are optional. When you choose an AI engine and run a feature, the data it needs is sent directly from this Mac to the provider you chose. This can include data from Google Drive.</p>
+<ul><li><b>Document summary and questions:</b> the file's name and type, part of the text extracted from it, and your question.</li>
+<li><b>Folder organizing and AI search:</b> file and folder names, types, locations and modified dates, and your search text.</li>
+<li><b>Recipients:</b> Google (Gemini), Anthropic (Claude), OpenAI, a compatible service whose address you entered, or the provider of an AI command-line tool you installed, whichever you chose. If you run a local LLM on this Mac, the data does not leave it.</li></ul>
+<p>The provider's own terms and privacy policy apply to data sent to it. API keys are stored in this Mac's Keychain. The developer does not use Google user data to train AI models.</p>
+<h2>Google policy compliance</h2>
+<p>Aether's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Deleting data and revoking access</h2>
+<ul><li>Signing out in the app deletes the stored sign-in token and asks Google to revoke access.</li>
+<li>You can remove access at any time on your <a href="https://myaccount.google.com/permissions">Google Account permissions page</a>.</li>
+<li>Temporary files can be cleared in the app under Settings › Advanced.</li>
+<li>To delete an AI API key, clear its field in Settings › AI Engine and save.</li></ul>
+<h2>Changes and contact</h2>
+<p>If this policy changes, this page and its effective date will be updated. Send questions through the <a href="https://github.com/flipclock-flippy/aether-site/issues">contact board</a>. It is public, so do not post personal information or API keys.</p>
+</section></main>
+<footer><a href="https://github.com/flipclock-flippy/aether-site/issues">문의 / Contact</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a><br>
+Aether는 Google 또는 Apple과 제휴하거나 보증을 받은 제품이 아닙니다. / Aether is not affiliated with or endorsed by Google or Apple.</footer>
+</body></html>
