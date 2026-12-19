@@ -1,5 +1,6 @@
 # 페이지 세 장을 같은 틀로 만듭니다: python3 build.py
 ISSUES="https://github.com/flipclock-flippy/aether-site/issues"
+LATEST="https://github.com/flipclock-flippy/aether-site/releases/latest"
 CSS="""
 :root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--sub:#5c5c63;--line:#dcdce0;--link:#0a63c9}
 @media(prefers-color-scheme:dark){:root{--bg:#18181a;--fg:#f2f2f4;--sub:#a8a8b0;--line:#38383d;--link:#6db3ff}}
@@ -10,7 +11,7 @@ header a.home{display:flex;align-items:center;gap:10px;font-weight:600;color:var
 a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
 h1{font-size:32px;line-height:1.3;margin:32px 0 12px}h2{font-size:21px;margin:40px 0 8px}
 .sub{color:var(--sub)}section[lang=en]{border-top:1px solid var(--line);margin-top:64px}
-li{margin:6px 0}footer{border-top:1px solid var(--line);margin-top:64px;padding-top:20px;padding-bottom:40px;color:var(--sub);font-size:14px}
+li{margin:6px 0}a.dl{display:inline-block;margin:8px 0 4px;padding:10px 22px;border-radius:10px;background:var(--link);color:#fff;font-weight:600}a.dl:hover{text-decoration:none;opacity:.9}.note{font-size:15px;color:var(--sub)}footer{border-top:1px solid var(--line);margin-top:64px;padding-top:20px;padding-bottom:40px;color:var(--sub);font-size:14px}
 """
 def page(name,title,ko,en):
     html=f"""<!DOCTYPE html>
@@ -24,9 +25,12 @@ Aether는 Google 또는 Apple과 제휴하거나 보증을 받은 제품이 아�
 </body></html>"""
     open(name,"w").write(html)
 
-page("index.html","Aether — Mac 파일 관리자","""
+page("index.html","Aether — Mac 파일 관리자",f"""
 <h1>Mac, iCloud, Google Drive를 한 창에서</h1>
 <p class="sub">Aether는 여러 곳에 흩어진 파일을 한 창에서 찾고, 열고, 옮기는 macOS 파일 관리자입니다. macOS 14 이상에서 동작합니다.</p>
+<p><a class="dl" href="{LATEST}">내려받기 (무료)</a></p>
+<p class="note">Apple 실리콘·Intel Mac 공용 · Developer ID 서명, Apple 공증. DMG를 열고 Aether를 「응용 프로그램」 폴더로 끌어다 놓으세요.<br>
+Google 로그인 때 「Google에서 확인하지 않은 앱」 화면이 나올 수 있습니다. 앱 이름이 Aether인지 확인한 뒤 「고급」을 눌러 계속하세요. AI 기능은 직접 발급한 API 키나 설치된 AI 도구로 씁니다.</p>
 <h2>할 수 있는 일</h2>
 <ul><li>이 Mac, 외장 디스크, iCloud Drive, Google Drive의 파일을 함께 탐색합니다.</li>
 <li>탭과 분할 보기로 폴더를 나란히 놓고 파일을 복사하거나 옮깁니다.</li>
@@ -35,9 +39,12 @@ page("index.html","Aether — Mac 파일 관리자","""
 <h2>Google Drive 권한을 쓰는 이유</h2>
 <p>Google 계정으로 로그인하면 Aether는 Google Drive 파일을 보고, 수정하고, 만들고, 삭제할 수 있는 권한을 요청합니다. 파일 관리자로서 사용자가 이미 가진 파일을 목록으로 보여 주고, 열고, 이름을 바꾸고, 옮기고, 올리고, 휴지통에 넣는 데 필요합니다. 다른 목적으로는 쓰지 않습니다.</p>
 <p>파일은 사용자의 Mac과 Google 사이에서 직접 오가며, Aether 개발자의 서버를 거치지 않습니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 있습니다.</p>
-""","""
+""",f"""
 <h1>Your Mac, iCloud and Google Drive in one window</h1>
 <p class="sub">Aether is a file manager for macOS 14 and later. It lets you find, open and move files that live in different places.</p>
+<p><a class="dl" href="{LATEST}">Download (free)</a></p>
+<p class="note">Universal (Apple silicon and Intel) · Signed with Developer ID and notarized by Apple. Open the DMG and drag Aether to Applications.<br>
+Google may show an “unverified app” screen when you sign in. Check that the app name is Aether, then choose Advanced to continue. AI features use your own API key or an installed AI tool.</p>
 <h2>What it does</h2>
 <ul><li>Browses files on this Mac, external disks, iCloud Drive and Google Drive.</li>
 <li>Shows folders side by side in tabs and split views so you can copy or move files.</li>
