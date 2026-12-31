@@ -11,7 +11,7 @@ Mac, iCloud Drive, Google Drive의 파일을 한 창에서 찾고, 열고, 옮�
 | 요구 사항 | macOS 14 이상, Apple 실리콘·Intel Mac (유니버설) |
 | 서명 | Developer ID 서명, Apple 공증 |
 | Google Drive | 자신의 Google 계정으로 로그인. 처음 로그인할 때 「Google에서 확인하지 않은 앱」 화면이 나올 수 있음 |
-| AI 기능(선택) | 직접 발급한 API 키(Gemini·Claude·ChatGPT), 설치된 AI 도구, 또는 로컬 LLM |
+| AI 기능(선택) | Mac에 내장된 Apple Intelligence로 이 Mac에서 처리 (macOS 26 이상, 1.4부터). 외부 AI 서비스로 보내지 않음 |
 | 네트워크 | 파일은 Mac과 Google 사이에서 직접 오가며 개발자 서버를 거치지 않음 |
 
 [개인정보처리방침](https://flipclock-flippy.github.io/aether-site/privacy.html) · [이용약관](https://flipclock-flippy.github.io/aether-site/terms.html)
